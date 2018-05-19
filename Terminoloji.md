@@ -13,8 +13,8 @@ Alınan, Üretilen, Satılan, Kullanılan herşey.
 |Tür    |Stok |Alış |Satış|Üretim|
 |---    |:---:|:---:|:---:|:---: |
 |Mal    |E/H  |E/H  |E/H  |E/H   |
-|Hizmet |E    |E    |E    |H     |
-|Tüketim|H    |H    |H    |H     |
+|Hizmet |H    |H    |H    |H     |
+|Tüketim|H    |E    |H    |H     |
 
 ## Kim
 ```
