@@ -1,6 +1,10 @@
 ## Ne
 
-    Alınan, Üretilen, Satılan, Kullanılan herşey: Mal, Hizmet, Tüketim
+    Alınan, Üretilen, Satılan, Kullanılan herşey.
+    Tür:
+        Mal: HamMadde, YarıMamül, Ürün
+        Hizmet: İşçilik 
+        Tüketim: Elektrik, Su
 
 ## Kim
 
