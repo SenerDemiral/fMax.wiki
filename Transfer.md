@@ -1,4 +1,4 @@
-Transfer bir malin birinden birine gecmesidir.
+Transfer bir malın(Ne) birinden(Kimden) birine(Kime) geçmesidir.
 
 |Tür   | Kimden  | Kime    | Sipariş | İrsaliye | Fatura   |
 |------| --------| ------- |---------|----------|----------|
@@ -6,8 +6,13 @@ Transfer bir malin birinden birine gecmesidir.
 |Satış | Firma   | Müşteri |    E    |    E     |    E     |
 |İç    | Depo    | Depo    |    E    |    E     |    H     |
 
-3 Asamadan olusur.
+Alış ve Satış Transferleri 3 aşamadan oluşur.
 
-1. Siparis
+1. Sipariş
 2. Sevk/Irsaliye
-3. Fatura (Fabrika ici transferlerde olmaz)
+3. Fatura
+
+İç Transferler 2 aşamadan oluşur.
+
+1. Sipariş
+2. Sevk/Irsaliye
