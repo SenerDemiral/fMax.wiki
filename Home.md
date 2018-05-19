@@ -1,4 +1,3 @@
 Welcome to the fMax wiki!
 
-Terminoloji
-
+[Terminoloji](https://github.com/SenerDemiral/fMax/wiki/Terminoloji)
